@@ -1,6 +1,3 @@
-# Target enrichment plastome analysis
-
-
 #### This repository contains scripts for off-target plastome recovery, assembly, and analysis from target enrichment data (e.g. Hyb-Seq) 
 
 #### If using the scripts from this repository you must cite

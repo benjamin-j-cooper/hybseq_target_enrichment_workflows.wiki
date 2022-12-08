@@ -48,15 +48,15 @@ save as genus_species_plastome_target_file.fasta
 
 
 ## Step 2: Download raw reads and run hybpiper 
-See Parts 1 & 2 on my [target enrichment orthology page](https://bitbucket.org/Calylophus/target_enrichment_orthology/src/master/)
+See Parts 1 & 2 on my [target enrichment orthology page](https://github.com/benjamin-j-cooper/hybseq_target_enrichment_workflows)
 When running hybpiper, use the plastome_target_file.fasta you created in Step 1		
 
 ## Step 3: Make Outgroups from genomes
-For instructions on preparing genomes as outgroups see Part 3 on my [target enrichment orthology page](https://bitbucket.org/Calylophus/target_enrichment_orthology/src/master/) 		
+For instructions on preparing genomes as outgroups see Part 3 on my [target enrichment orthology page](https://github.com/benjamin-j-cooper/hybseq_target_enrichment_workflows) 		
 I used 4 high quality genomes as outgroups in my PAFTOL Caryophyllaceae plastome analysis. 
 
 ## Step 4: Align with OMM_MACSE
-See Part 4 on my [target enrichment orthology page](https://bitbucket.org/Calylophus/target_enrichment_orthology/src/master/) 		
+See Part 4 on my [target enrichment orthology page](https://github.com/benjamin-j-cooper/hybseq_target_enrichment_workflows) 		
 
 
 

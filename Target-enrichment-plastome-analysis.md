@@ -1,8 +1,8 @@
-#### This repository contains scripts for off-target plastome recovery, assembly, and analysis from target enrichment data (e.g. Hyb-Seq) 
+This repository contains scripts for off-target plastome recovery, assembly, and analysis from target enrichment data (e.g. Hyb-Seq) 
 
 ## Step 1: Make plastome target file
 
-#### First you will need to select a reference genome
+First select a reference genome
 The reference you select for the target file can have a big impact on gene recovery.
 For details see the [hybpiper documentation](https://github.com/mossmatters/HybPiper/wiki/Troubleshooting,-common-issues,-and-recommendations)
 
@@ -23,7 +23,7 @@ TTTATTATAGCCTTCATTGCTGCTCCTCCAGTAGATATTGATG...
 
 save as genus_species_plastome_target_file.fasta
 
-#### add in additional samples to target file with blast		
+add in additional samples to target file with blast		
 
 
 ## Step 2: Download raw reads and run hybpiper 
